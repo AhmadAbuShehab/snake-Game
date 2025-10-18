@@ -4,6 +4,6 @@ public class SnakeGame {
 
         new GameFrame();
 
-        System.out.println("Ahmad abu shehab");
+
     }
 }
